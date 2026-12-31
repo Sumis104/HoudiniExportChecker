@@ -1,5 +1,5 @@
 import maya.cmds as cmds
-from houdini_export_checker.result import CheckResult, Judge
+from HoudiniExportChecker.result import CheckResult, Judge
 
 def unitchecker():
     unit = cmds.currentUnit(query=True,linear=True)

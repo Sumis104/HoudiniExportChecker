@@ -1,6 +1,6 @@
 import maya.cmds as cmds
 import re
-from houdini_export_checker.result import CheckResult, Judge
+from HoudiniExportChecker.result import CheckResult, Judge
 
 def namechecker(fullpath):
     passpattern = r"^[a-zA-Z]+([a-zA-Z0-9_])*$"
