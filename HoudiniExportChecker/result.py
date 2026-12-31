@@ -2,8 +2,8 @@ import dataclasses
 import enum
 
 class Judge(enum.Enum):
-    WARNING = 1
-    ERROR = 2
+    WARNING = 0
+    ERROR = 1
 
 @dataclasses.dataclass
 class CheckResult:
