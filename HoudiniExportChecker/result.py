@@ -2,7 +2,6 @@ import dataclasses
 import enum
 
 class Judge(enum.Enum):
-    PASS = 0
     WARNING = 1
     ERROR = 2
 
